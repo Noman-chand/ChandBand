@@ -1,0 +1,96 @@
+/* Tailwind setup and the site's design tokens. Colours also live in src/theme/colors.js for MUI. */
+
+/* MUI styles sit in the "mui" layer, so Tailwind utilities can always override them. */
+@layer theme, base, mui, components, utilities;
+
+@import 'tailwindcss';
+@import 'swiper/css' layer(components);
+@import 'swiper/css/pagination' layer(components);
+
+@theme {
+  --color-night: #2336a0;
+  --color-ink: #17206b;
+  --color-moon: #ffe49a;
+  --color-marigold: #ffb020;
+  --color-rani: #d81e6a;
+  --color-paper: #eef1fc;
+
+  --font-display: 'Lalezar', sans-serif;
+  --font-body: 'Anek Latin Variable', sans-serif;
+  --font-urdu: 'Noto Nastaliq Urdu Variable', serif;
+
+  --spacing-gutter: clamp(1.25rem, 4vw, 3rem);
+  --spacing-section: clamp(4rem, 9vw, 7rem);
+
+  --animate-drum-hit: drum-hit 0.25s ease-out;
+  --animate-drum-ring: drum-ring 0.5s ease-out forwards;
+  --animate-twinkle: twinkle 3s ease-in-out infinite;
+
+  @keyframes twinkle {
+    50% {
+      opacity: 0.2;
+      transform: scale(0.6);
+    }
+  }
+
+  @keyframes drum-hit {
+    from {
+      transform: scale(0.965);
+    }
+  }
+
+  @keyframes drum-ring {
+    from {
+      r: 40px;
+      stroke-width: 14;
+    }
+    to {
+      r: 166px;
+      stroke-width: 0;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    @apply bg-paper font-body text-lg/relaxed text-ink;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display leading-[1.05] font-normal text-balance;
+  }
+
+  h1 {
+    font-size: clamp(2.75rem, 6.4vw, 5.25rem);
+  }
+
+  h2 {
+    font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  }
+
+  h3 {
+    font-size: 1.6rem;
+  }
+
+  p {
+    max-width: 58ch;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-rani);
+    outline-offset: 3px;
+  }
+}
+
+/* Put on dark sections so focus rings stay visible. */
+@utility on-dark {
+  & :focus-visible {
+    outline-color: var(--color-moon);
+  }
+}

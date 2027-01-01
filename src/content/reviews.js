@@ -1,0 +1,81 @@
+// Client reviews, shown in the carousel on the Home page.
+// lang: 'en' (English) or 'ur' (Urdu). rating: 1 to 5 stars.
+//
+// These are SAMPLE reviews written to show the layout. Before the site goes live,
+// replace each one with a real client's words (ask their permission first),
+// then delete its `sample: true` line to remove the "Sample" tag.
+
+export const reviews = [
+  {
+    id: 1,
+    lang: 'en',
+    text: 'You came to our university last night and the performance was fantastic. The whole hall was on its feet, and students who never sing were singing along by the second song.',
+    name: 'Ayesha',
+    event: 'University annual night',
+    rating: 5,
+    sample: true,
+  },
+  {
+    id: 2,
+    lang: 'ur',
+    text: 'مہندی کی رات بینڈ نے ایسا سماں باندھا کہ بزرگ بھی ڈھولک کے ساتھ تالیاں بجاتے رہے۔ ہماری ہر فرمائش پوری کی گئی۔',
+    name: 'عمران احمد',
+    event: 'مہندی',
+    rating: 5,
+    sample: true,
+  },
+  {
+    id: 3,
+    lang: 'en',
+    text: 'We booked them for our company annual dinner. They arrived on time, had the sound checked before the guests came, and the set was exactly right for the crowd.',
+    name: 'Bilal',
+    event: 'Corporate dinner',
+    rating: 5,
+    sample: true,
+  },
+  {
+    id: 4,
+    lang: 'ur',
+    text: 'ولیمے پر غزلیں اتنی خوبصورت تھیں کہ مہمان سننے کے لیے رک گئے۔ آواز بھی مناسب رکھی تاکہ لوگ آپس میں بات کر سکیں۔',
+    name: 'سعدیہ خان',
+    event: 'ولیمہ',
+    rating: 5,
+    sample: true,
+  },
+  {
+    id: 5,
+    lang: 'en',
+    text: "For my father's 60th birthday they learned two of his favourite old songs just for the night. He still talks about it.",
+    name: 'Hina',
+    event: 'Birthday party',
+    rating: 5,
+    sample: true,
+  },
+  {
+    id: 6,
+    lang: 'ur',
+    text: 'قوالی کی محفل میں ایسا رنگ جما کہ رات کے دو بج گئے اور کسی کا اٹھنے کو دل نہیں چاہا۔',
+    name: 'رشید صاحب',
+    event: 'قوالی نائٹ',
+    rating: 5,
+    sample: true,
+  },
+  {
+    id: 7,
+    lang: 'en',
+    text: 'The barat entrance gave everyone goosebumps. Our photographer said it was the best entry he had filmed all season.',
+    name: 'Usman',
+    event: 'Barat',
+    rating: 5,
+    sample: true,
+  },
+  {
+    id: 8,
+    lang: 'ur',
+    text: 'یونیورسٹی کے کلچرل فیسٹیول میں آپ کی پرفارمنس کمال تھی۔ طلبہ نے ایک کے بعد ایک گانے کی فرمائش کر کے شو لمبا کروا دیا۔',
+    name: 'طلبہ سوسائٹی',
+    event: 'کلچرل فیسٹیول',
+    rating: 4,
+    sample: true,
+  },
+]
