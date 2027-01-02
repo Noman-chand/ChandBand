@@ -12,7 +12,8 @@ export default function AboutSinger() {
           <img
             src={singer.photo}
             alt={singer.name}
-            className={`${photoShape} object-cover object-[center_30%]`}
+            style={{ objectPosition: singer.photoPosition }}
+            className={`${photoShape} object-cover`}
           />
         ) : (
           <div className={`${photoShape} grid place-items-center bg-moon p-8 text-center`}>

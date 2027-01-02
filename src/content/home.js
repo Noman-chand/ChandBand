@@ -25,31 +25,44 @@ export const legacy = {
   button: 'Read our story',
 }
 
-// Photos in the `public` folder, shown on the Home page.
-// The first and last look best wide, the middle two tall.
+// Photos in the `public` folder, shown in the Home page gallery.
+// They repeat in groups of four: wide, tall, tall, wide. Wide photos suit the 1st and 4th place of each group.
+// `position` (optional) chooses which part stays in view when the tile crops the photo.
 export const gallery = {
   kicker: 'From our nights',
   title: 'See the band live',
   photos: [
+    { src: '/Group_Pic.jpeg', alt: 'The whole band on a stage decorated with roses', caption: 'The band together' },
     {
-      src: '/mehdiEvent.jpg',
-      alt: 'The band playing at a mehndi in front of a yellow and white flower wall',
-      caption: 'Mehndi night',
+      src: '/zeesahn_black_pic.jpeg',
+      alt: 'Zeeshan Chand Tawakkal singing at the harmonium under soft stage light',
+      caption: 'Zeeshan at the harmonium',
+      position: 'center 45%',
     },
     {
-      src: '/leadSinger.jpg',
-      alt: 'Zeeshan Chand Tawakkal singing on a stage decorated with flowers and chandeliers',
-      caption: 'Zeeshan Chand Tawakkal',
-    },
-    {
-      src: '/shadiEvent.jpg',
-      alt: 'Zeeshan Chand Tawakkal singing at a wedding, with marigold garlands behind him',
+      src: '/marriage_event.jpeg',
+      alt: 'Zeeshan Chand Tawakkal singing at a wedding stage decorated with roses',
       caption: 'Wedding function',
+      position: 'center 30%',
+    },
+    { src: '/audiance.jpeg', alt: 'Guests gathered around the band in a decorated hall', caption: 'A full hall' },
+    { src: '/kips_event.jpeg', alt: 'The band on stage under purple lights, playing to a full hall', caption: 'KIPS event' },
+    {
+      src: '/IUB_Event.jpeg',
+      alt: 'Zeeshan Chand Tawakkal singing at the harmonium at a university event',
+      caption: 'University event, IUB',
+      position: 'center 30%',
     },
     {
-      src: '/iub_event.jpg',
-      alt: 'The band seated with harmoniums and tabla at a university event',
-      caption: 'University event, IUB',
+      src: '/zeesahn_solo_2.jpeg',
+      alt: 'Zeeshan Chand Tawakkal singing on a stage with chandeliers and flowers',
+      caption: 'Under the chandeliers',
+      position: 'center 65%',
+    },
+    {
+      src: '/Mehndi_Qawali_Night.jpeg',
+      alt: 'The band playing a qawwali at a mehndi, with marigold garlands behind them',
+      caption: 'Mehndi qawwali night',
     },
   ],
 }
@@ -71,6 +84,8 @@ export const reviewsIntro = {
 }
 
 export const booking = {
+  photo: '/Group_Pic.jpeg',
+  photoAlt: 'The whole band on a stage decorated with roses',
   title: 'Tell us your date',
   text: 'Booking happens on WhatsApp, directly with the band.',
   // The popup after the form is sent. {event} is replaced with the event they chose.

@@ -25,6 +25,17 @@
   --animate-drum-hit: drum-hit 0.25s ease-out;
   --animate-drum-ring: drum-ring 0.5s ease-out forwards;
   --animate-twinkle: twinkle 3s ease-in-out infinite;
+  --animate-marquee-right: marquee-right 70s linear infinite;
+
+  /* The list holds the photos twice, so sliding by half of it loops seamlessly. */
+  @keyframes marquee-right {
+    from {
+      transform: translateX(-50%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
 
   @keyframes twinkle {
     50% {

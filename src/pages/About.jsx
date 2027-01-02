@@ -1,6 +1,6 @@
 import AboutFounder from '../components/about/AboutFounder.jsx'
 import AboutIntro from '../components/about/AboutIntro.jsx'
-import AboutStage from '../components/about/AboutStage.jsx'
+import AboutPhotoStrip from '../components/about/AboutPhotoStrip.jsx'
 import AboutSteps from '../components/about/AboutSteps.jsx'
 import AboutTeam from '../components/about/AboutTeam.jsx'
 import PageHeader from '../components/common/PageHeader.jsx'
@@ -12,7 +12,7 @@ export default function About() {
       <PageHeader title={about.title} />
       <AboutIntro />
       <AboutFounder />
-      <AboutStage />
+      <AboutPhotoStrip />
       <AboutTeam />
       <AboutSteps />
     </>

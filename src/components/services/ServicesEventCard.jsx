@@ -5,7 +5,7 @@ import WhatsAppButton from '../common/WhatsAppButton.jsx'
 
 /** One event outside the wedding nights: photo, details and a booking button. */
 export default function ServicesEventCard({ event }) {
-  const { id, name, urdu, kind, details, photo, photoAlt } = event
+  const { id, name, urdu, kind, details, photo, photoAlt, photoPosition } = event
 
   return (
     <article
@@ -18,6 +18,7 @@ export default function ServicesEventCard({ event }) {
             src={photo}
             alt={photoAlt}
             loading="lazy"
+            style={{ objectPosition: photoPosition }}
             className="absolute inset-0 size-full object-cover object-[center_30%] transition-transform duration-700 group-hover:scale-105"
           />
         )}

@@ -7,7 +7,7 @@ import WhatsAppButton from '../common/WhatsAppButton.jsx'
 
 /** One wedding night in full: details, what is included, a booking button, and a photo if there is one. */
 export default function ServicesNightRow({ night }) {
-  const { id, name, urdu, moon, tone, details, includes, photo, photoAlt } = night
+  const { id, name, urdu, moon, tone, details, includes, photo, photoAlt, photoPosition } = night
   const { surface, moonLight } = tones[tone]
 
   return (
@@ -40,6 +40,7 @@ export default function ServicesNightRow({ night }) {
             src={photo}
             alt={photoAlt}
             loading="lazy"
+            style={{ objectPosition: photoPosition }}
             className="aspect-[4/3] w-full rounded-3xl object-cover object-[center_30%] shadow-2xl ring-4 ring-white/30"
           />
         )}

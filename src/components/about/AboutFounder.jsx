@@ -19,7 +19,8 @@ export default function AboutFounder() {
             src={founder.photo}
             alt={founder.name}
             loading="lazy"
-            className="relative aspect-[4/5] w-full rounded-t-full border-4 border-moon object-cover object-[center_20%] shadow-2xl"
+            style={{ objectPosition: founder.photoPosition }}
+            className="relative aspect-[4/5] w-full rounded-t-full border-4 border-moon object-cover shadow-2xl"
           />
           <figcaption className="absolute -bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-moon px-6 py-2 font-semibold whitespace-nowrap text-ink shadow-lg">
             {founder.name}

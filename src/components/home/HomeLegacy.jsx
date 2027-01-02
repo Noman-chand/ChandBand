@@ -14,10 +14,11 @@ export default function HomeLegacy() {
       <Container>
         <div className="grid overflow-hidden rounded-[2rem] bg-white shadow-lg md:grid-cols-[1fr_1.3fr]">
           <img
-            src={founder.photo}
-            alt={founder.name}
+            src={founder.storyPhoto}
+            alt={founder.storyPhotoAlt}
             loading="lazy"
-            className="h-80 w-full object-cover object-[center_15%] md:h-full"
+            style={{ objectPosition: founder.storyPhotoPosition }}
+            className="h-80 w-full object-cover md:h-full"
           />
           <div className="relative p-[clamp(2rem,5vw,4rem)]">
             <span aria-hidden="true" className="absolute top-0 left-0 h-full w-2 bg-linear-to-b from-marigold via-rani to-night max-md:hidden" />

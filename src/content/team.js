@@ -14,7 +14,7 @@ export const teamIntro = {
 }
 
 export const team = [
-  { id: 1, name: 'Zeeshan Chand Tawakkal', role: 'Lead singer', photo: '/shadiEvent.jpg', tone: 'moon' },
+  { id: 1, name: 'Zeeshan Chand Tawakkal', role: 'Lead singer', photo: '/zeesahn_solo.jpeg', tone: 'moon' },
   { id: 2, name: 'Member name', role: 'Dholak', photo: unsplash('1519892300165-cb5542fb47c7'), tone: 'rani' },
   { id: 3, name: 'Member name', role: 'Tabla', photo: unsplash('1514320291840-2e0a9bf2a9ae'), tone: 'marigold' },
   { id: 4, name: 'Member name', role: 'Keyboard', photo: unsplash('1525362081669-2b476bb628c3'), tone: 'light' },

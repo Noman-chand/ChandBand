@@ -2,6 +2,7 @@
 // 'crescent', 'half' or 'full'. `tone` picks its colour in theme/tones.js:
 // 'marigold', 'rani', 'moon', 'light' or 'paper'. `kind` is the small label on the Home page card.
 // `photo` (optional) is an image in the `public` folder, shown on the Services page.
+// `photoPosition` (optional) chooses which part stays in view when it is cropped, e.g. 'center 60%'.
 
 export const weddingNights = [
   {
@@ -20,8 +21,9 @@ export const weddingNights = [
   },
   {
     id: 'barat',
-    photo: '/shadiEvent.jpg',
-    photoAlt: 'Zeeshan Chand Tawakkal singing at a wedding, with marigold garlands behind him',
+    photo: '/marriage_event.jpeg',
+    photoAlt: 'Zeeshan Chand Tawakkal singing at a wedding stage decorated with roses',
+    photoPosition: 'center 30%',
     name: 'Barat',
     urdu: 'بارات',
     moon: 'half',
@@ -37,6 +39,9 @@ export const weddingNights = [
     name: 'Walima',
     urdu: 'ولیمہ',
     moon: 'full',
+    photo: '/zeesahn_solo_2.jpeg',
+    photoAlt: 'Zeeshan Chand Tawakkal singing on a stage with chandeliers and flowers',
+    photoPosition: 'center 65%',
     kind: 'Wedding night',
     tone: 'moon',
     summary: 'Ghazals and soft film songs while guests talk and eat.',
@@ -49,8 +54,9 @@ export const weddingNights = [
 export const otherEvents = [
   {
     id: 'ghazal',
-    photo: '/instruments/harmonium.jpg',
-    photoAlt: 'Close-up of hands playing a harmonium',
+    photo: '/zeesahn_black_pic.jpeg',
+    photoAlt: 'Zeeshan Chand Tawakkal singing at the harmonium under soft stage light',
+    photoPosition: 'center 45%',
     name: 'Ghazal night',
     urdu: 'غزل',
     kind: 'Mehfil',
@@ -60,8 +66,8 @@ export const otherEvents = [
   },
   {
     id: 'qawwali',
-    photo: '/iub_event.jpg',
-    photoAlt: 'The band seated with harmoniums and tabla at a university event',
+    photo: '/Mehndi_Qawali_Night.jpeg',
+    photoAlt: 'The band playing a qawwali at a mehndi, with marigold garlands behind them',
     name: 'Qawwali night',
     urdu: 'قوالی',
     kind: 'Evening',
@@ -71,8 +77,8 @@ export const otherEvents = [
   },
   {
     id: 'birthday',
-    photo: '/leadSinger.jpg',
-    photoAlt: 'Zeeshan Chand Tawakkal singing on a stage decorated with flowers and chandeliers',
+    photo: '/stage.jpeg',
+    photoAlt: 'The band on a stage decorated with red, white and blue balloons',
     name: 'Birthday',
     urdu: 'سالگرہ',
     kind: 'Celebration',
@@ -82,8 +88,8 @@ export const otherEvents = [
   },
   {
     id: 'private',
-    photo: '/mehdiEvent.jpg',
-    photoAlt: 'The band playing in front of a yellow and white flower wall',
+    photo: '/team_member.jpeg',
+    photoAlt: 'Four members of the band singing with harmonium and tabla',
     name: 'Private party',
     urdu: 'نجی محفل',
     kind: 'Gathering',
@@ -93,8 +99,8 @@ export const otherEvents = [
   },
   {
     id: 'corporate',
-    photo: '/shadiEvent.jpg',
-    photoAlt: 'Zeeshan Chand Tawakkal singing with the band, marigold garlands behind him',
+    photo: '/kips_event.jpeg',
+    photoAlt: 'The band on stage under purple lights, playing to a full hall at a KIPS event',
     name: 'Corporate event',
     urdu: 'کارپوریٹ تقریب',
     kind: 'Business',
